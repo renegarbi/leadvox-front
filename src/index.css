@@ -1,0 +1,44 @@
+/* RESET GLOBAL LEADVOX */
+/* Base propre, suppression des styles Vite par défaut */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  background-color: #0d1117; /* Fond Leadvox */
+  color: #ffffff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Empêche le centrage automatique venant du template Vite */
+body {
+  display: block !important;
+  place-items: unset !important;
+}
+
+/* Liens */
+a {
+  color: #4f8bff;
+  text-decoration: none;
+}
+a:hover {
+  color: #80aaff;
+}
+
+/* Boutons global (optionnel) */
+button {
+  background: #111827;
+  border: 1px solid #1f2937;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+button:hover {
+  border-color: #3b82f6;
+}
